@@ -1,0 +1,265 @@
+{
+    "template": {
+        "basic": {
+            "processName": "流程"
+        },
+        "globalListener": {}
+    },
+    "bizFigures": [
+        {
+            "id": "680c62b7-ce54-ab66-51c9-949b7f417158",
+            "attr": {
+                "type": "Start",
+                "nodeType": "Start",
+                "x": 237,
+                "y": 60
+            },
+            "userData": {
+                "basic": {
+                    "nodeName": "开始"
+                },
+                "extension": {
+                    "revoke": true,
+                    "addsign": true
+                },
+                "nodeType": "Start"
+            }
+        },
+        {
+            "id": "8f06ec2a-d818-3d02-21a1-afd271671748",
+            "attr": {
+                "type": "ExclusiveGateway",
+                "nodeType": "ExclusiveGateway",
+                "x": 231,
+                "y": 156
+            },
+            "userData": {
+                "basic": {
+                    "nodeName": "互斥网关"
+                },
+                "nodeType": "ExclusiveGateway"
+            }
+        },
+        {
+            "id": "d01c3cc4-8eb3-a8ab-621f-45f210b04848",
+            "attr": {
+                "type": "ServiceTask",
+                "nodeType": "ServiceTask",
+                "x": 361,
+                "y": 159
+            },
+            "userData": {
+                "basic": {
+                    "nodeName": "服务任务"
+                },
+                "ccToUsers": {},
+                "executionListener": {},
+                "nodeType": "ServiceTask"
+            }
+        },
+        {
+            "id": "421b67b4-89e4-fda9-5cf0-6c6a1d040fdf",
+            "attr": {
+                "type": "DataConversionTask",
+                "nodeType": "DataConversionTask",
+                "x": 33,
+                "y": 159
+            },
+            "userData": {
+                "basic": {
+                    "nodeName": "数据转换"
+                },
+                "nodeType": "DataConversionTask"
+            }
+        },
+        {
+            "id": "87960aab-0b6f-8bb4-93aa-e42bf250afc3",
+            "attr": {
+                "type": "UserTask",
+                "nodeType": "UserTask",
+                "x": 197,
+                "y": 309
+            },
+            "userData": {
+                "basic": {
+                    "nodeName": "用户任务"
+                },
+                "executors": {},
+                "extension": {
+                    "actionType": [
+                        "approve",
+                        "turn_do",
+                        "addsign",
+                        "reject"
+                    ],
+                    "returnType": [
+                        "BACK_DIRECTLY"
+                    ],
+                    "allowReturnTo": "ALL_BEFORE_NODE"
+                },
+                "taskListener": {},
+                "messageVO": {
+                    "messages": []
+                },
+                "nodeType": "UserTask"
+            }
+        },
+        {
+            "id": "c9635e07-effe-7814-563e-ab75e2f428a4",
+            "attr": {
+                "type": "End",
+                "nodeType": "End",
+                "x": 237,
+                "y": 456
+            },
+            "userData": {
+                "basic": {
+                    "nodeName": "结束"
+                },
+                "nodeType": "End"
+            }
+        }
+    ],
+    "noneBizFigures": [
+        {
+            "id": "b76f8d1e-1103-2394-56b4-d004473e5984",
+            "attr": {
+                "type": "Remarks",
+                "x": 568,
+                "y": 68
+            },
+            "userData": {
+                "text": "文本描述",
+                "shapeAttr": {
+                    "config": {
+                        "text": {
+                            "rules": [
+                                {
+                                    "required": true,
+                                    "message": "必填"
+                                }
+                            ]
+                        },
+                        "fontSize": {
+                            "rules": [
+                                {
+                                    "required": true,
+                                    "message": "必填"
+                                }
+                            ]
+                        }
+                    },
+                    "text": "文本描述",
+                    "width": 120,
+                    "height": 60,
+                    "fontSize": 14,
+                    "stroke": 2,
+                    "bold": true,
+                    "alpha": 1,
+                    "fontColor": "rgba(144,19,254,1)",
+                    "color": "rgba(80,227,194,1)",
+                    "bgColor": "rgba(0,0,0,0)",
+                    "dasharray": "- "
+                }
+            }
+        }
+    ],
+    "lines": [
+        {
+            "id": "091d90b2-b21e-6b38-73a8-4e92ac245575",
+            "attr": {},
+            "source": {
+                "id": "d01c3cc4-8eb3-a8ab-621f-45f210b04848",
+                "portType": "bottom"
+            },
+            "target": {
+                "id": "87960aab-0b6f-8bb4-93aa-e42bf250afc3",
+                "portType": "right"
+            },
+            "userData": {}
+        },
+        {
+            "id": "bdde793d-c4b8-4f7e-f136-b026d8834c52",
+            "attr": {},
+            "source": {
+                "id": "421b67b4-89e4-fda9-5cf0-6c6a1d040fdf",
+                "portType": "bottom"
+            },
+            "target": {
+                "id": "87960aab-0b6f-8bb4-93aa-e42bf250afc3",
+                "portType": "left"
+            },
+            "userData": {}
+        },
+        {
+            "id": "6e56f3dc-9041-6a55-fec5-dd5d08da686c",
+            "attr": {},
+            "source": {
+                "id": "87960aab-0b6f-8bb4-93aa-e42bf250afc3",
+                "portType": "bottom"
+            },
+            "target": {
+                "id": "c9635e07-effe-7814-563e-ab75e2f428a4",
+                "portType": "top"
+            },
+            "userData": {}
+        },
+        {
+            "id": "d2d79cb1-918f-9205-3920-ba83a1775eac",
+            "attr": {},
+            "source": {
+                "id": "8f06ec2a-d818-3d02-21a1-afd271671748",
+                "portType": "bottom"
+            },
+            "target": {
+                "id": "87960aab-0b6f-8bb4-93aa-e42bf250afc3",
+                "portType": "top"
+            },
+            "userData": {
+                "branchData": {
+                    "defaultTrans": true,
+                    "conditionExpr": null
+                }
+            }
+        },
+        {
+            "id": "21dc77ad-f226-a984-5f78-d5073fcf15d9",
+            "attr": {},
+            "source": {
+                "id": "8f06ec2a-d818-3d02-21a1-afd271671748",
+                "portType": "left"
+            },
+            "target": {
+                "id": "421b67b4-89e4-fda9-5cf0-6c6a1d040fdf",
+                "portType": "right"
+            },
+            "userData": {}
+        },
+        {
+            "id": "35f9ca62-65d0-0b3f-9f88-1e6091715adc",
+            "attr": {},
+            "source": {
+                "id": "8f06ec2a-d818-3d02-21a1-afd271671748",
+                "portType": "right"
+            },
+            "target": {
+                "id": "d01c3cc4-8eb3-a8ab-621f-45f210b04848",
+                "portType": "left"
+            },
+            "userData": {}
+        },
+        {
+            "id": "2ce5dfb9-8f52-2a57-c83e-1562805c5145",
+            "attr": {},
+            "source": {
+                "id": "680c62b7-ce54-ab66-51c9-949b7f417158",
+                "portType": "bottom"
+            },
+            "target": {
+                "id": "8f06ec2a-d818-3d02-21a1-afd271671748",
+                "portType": "top"
+            },
+            "userData": {}
+        }
+    ]
+}

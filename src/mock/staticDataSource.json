@@ -1,0 +1,36 @@
+{
+    "eventList": [
+        {
+            "title": "测试活动1",
+            "key": "11ed1924a9ee7f149abf1da7b7288998"
+        },
+        {
+            "title": "测试活动2",
+            "key": "11ed192444902e7b85b56b2595733321"
+        }
+    ],
+    "eventExecutionTime": [
+        {
+            "key": "LEAVE_NODE",
+            "title": "环节结束"
+        }
+    ],
+    "msgNotifyExecutionTime": [
+        {
+            "key": "ARRIVE_NODE",
+            "title": "环节到达"
+        },
+        {
+            "key": "RETURN_NODE",
+            "title": "环节被退回"
+        },
+        {
+            "key": "HAVE_TIMEOUT",
+            "title": "环节超时"
+        },
+        {
+            "key": "LEAVE_NODE",
+            "title": "环节结束"
+        }
+    ]
+}
